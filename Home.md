@@ -1,6 +1,6 @@
 # Welcome to the C19UVCSteriliserForFFR Project
 
-Project registered with HelpWithCovid 
+Project registered with HelpWithCovid:  
 [UV-C Light cabinet to sterilise used FFR masks](https://helpwithcovid.com/projects/545-uv-c-light-cabinet-to-sterilise-used-ffr-masks)
 
 ***
