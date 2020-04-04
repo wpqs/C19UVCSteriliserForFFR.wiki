@@ -1,5 +1,5 @@
 # Components needed to build the UV-C Cabinet
-Please contact will@c19Quarantine.org if you are able to provide additional sources or otherwise help people find the components needed. 
+Please contact will@c19Quarantine.org if you are able to provide additional sources or otherwise help people find the components they need. 
 ### UV-C Bulbs
 * [Hozelock 13 W UVC Lamp - Amazon.co.uk](https://www.amazon.co.uk/gp/product/B00E5BI3RW/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)
 
