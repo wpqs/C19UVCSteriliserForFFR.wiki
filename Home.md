@@ -12,7 +12,7 @@ Shortage of filtering facepiece respirators (FFR) might be alleviated somewhat i
 
 ## Current Status
 * Initial design for prototype (v4.0) completed - see [Sketch](https://github.com/wpqs/C19UVCSteriliserForFFR/blob/master/CabinetDesign/DIY-UVC-LightCabinetToSteriliseUsedFFRMask-Sketch-V4.0.pdf) and [Cross section](https://github.com/wpqs/C19UVCSteriliserForFFR/blob/master/CabinetDesign/DIY-UVC-LightCabinetToSteriliseUsedFFRMask-CrossSection-V4.0.pdf). 
-* Seeking [peer review of design](Peer-Review-of-Prototype-Designs) and interest from scientists able to test the prototype for SARS-Cov-2 (virus causing Covid-19), particularly help with determining the exposure times for various types of UV-C bulbs and box sizes (d, angle theta). Contact will@c19Quarantine.org for more information.
+* Seeking [peer review of design](Peer-Review-of-Prototype-Designs) and interest from scientists able to test the prototype for SARS-Cov-2 (virus causing Covid-19), particularly help with determining the exposure times for various types of UV-C bulbs and box sizes (d, angle theta). 
 * [Sourcing Components](Sources-for-Components) especially UV-C bulbs. 
 
 ## Team
