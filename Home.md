@@ -12,10 +12,10 @@ Shortage of filtering facepiece respirators (FFR) might be alleviated somewhat i
 * [Effectiveness of three decontamination treatments against influenza virus applied to filtering facepiece respirators](https://www.ncbi.nlm.nih.gov/pubmed/21859950) - Paper authored by scientists at Department of Pathology and Microbiology, University of Nebraska Medical Center, Omaha, NE 68198, USA
 
 ## Current Status
-* Initial design for prototype (v4.0) completed - see [Sketch](https://github.com/wpqs/C19UVCSteriliserForFFR/blob/master/CabinetDesign/DIY-UVC-LightCabinetToSteriliseUsedFFRMask-Sketch-V4.0.pdf) and [Cross section 4.0](https://github.com/wpqs/C19UVCSteriliserForFFR/blob/master/CabinetDesign/DIY-UVC-LightCabinetToSteriliseUsedFFRMask-CrossSection-V4.0.pdf). 
+* Initial design for prototype (v4.0) completed - see [Sketch](https://github.com/wpqs/C19UVCSteriliserForFFR/blob/master/CabinetDesign/DIY-UVC-LightCabinetToSteriliseUsedFFRMask-Sketch-V4.0.pdf) and [Cross section](https://github.com/wpqs/C19UVCSteriliserForFFR/blob/master/CabinetDesign/DIY-UVC-LightCabinetToSteriliseUsedFFRMask-CrossSection-V4.0.pdf). 
 * Seeking peer review and interest from scientists able to test the design for SARS-Cov-2 (virus causing Covid-19), particularly determination of the exposure times for various types of UV-C bulbs and box sizes (d, angle theta).
 
 ## Team
-* Will Stott, PhD (Large Clinical trial for Ovarian Cancer, UCL Institute for Womens Health). 
+* Will Stott, PhD (Large Clinical trial for Ovarian Cancer, UCL Institute for Womens Health) currently working as a Software Developer 
 
 
