@@ -11,9 +11,13 @@ Shortage of filtering facepiece respirators (FFR) might be alleviated somewhat i
 * [Effectiveness of three decontamination treatments against influenza virus applied to filtering facepiece respirators](https://www.ncbi.nlm.nih.gov/pubmed/21859950) - Paper authored by scientists at Department of Pathology and Microbiology, University of Nebraska Medical Center, Omaha, NE 68198, USA
 
 ## Current Status
-* Initial design for [prototype v4.0](prototype-v4.0) completed. 
+* Initial design for [prototype v4.0](Prototype-Design-v4.0) completed. 
 * Seeking [peer review of design](Peer-Review-of-Prototype-Designs) and interest from scientists able to test the prototype for SARS-Cov-2 (virus causing Covid-19), particularly help with determining the exposure times for various types of UV-C bulbs and box sizes (d, angle theta). 
 * [Sourcing Components](Sources-for-Components) especially UV-C bulbs. 
+
+## Design Historyt
+
+* 04-04-20 - [prototype v4.0](Prototype-Design-v4.0): first published prototype - NOT READY FOR USE
 
 ## Team
 * Will Stott (will@c19Quarantine.org): PhD (Large Clinical trial for Ovarian Cancer, UCL Institute for Womens Health) currently working as a Software Developer
