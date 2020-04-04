@@ -16,6 +16,6 @@ Shortage of filtering facepiece respirators (FFR) might be alleviated somewhat i
 * [Sourcing Components](Sources-for-Components) especially UV-C bulbs. 
 
 ## Team
-* [Will Stott](will@c19Quarantine.org), PhD (Large Clinical trial for Ovarian Cancer, UCL Institute for Womens Health) currently working as a Software Developer
+* Will Stott (will@c19Quarantine.org): PhD (Large Clinical trial for Ovarian Cancer, UCL Institute for Womens Health) currently working as a Software Developer
 
 
