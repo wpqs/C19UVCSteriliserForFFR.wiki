@@ -4,7 +4,7 @@ Please contact will@c19Quarantine.org if you are able to provide additional sour
 * [Hozelock 13 W UVC Lamp - Amazon.co.uk](https://www.amazon.co.uk/gp/product/B00E5BI3RW/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)
 
 ### Bulb Holders
-* Hozelock 13 W UVC Lamp
+* Hozelock 13 W UVC Lamp - PLS design with 2 small pin connections at one end only. 
 
 ### Plastic Boxes
 * [Really Useful Bankers Box - Amazon.co.uk](https://www.amazon.co.uk/Really-Useful-Box-Litre-Storage/dp/B00DTVXGGW/ref=sr_1_4?crid=1F86VYKUDKP3E&dchild=1&keywords=really+useful+storage+boxes&qid=1585909449&s=officeproduct&sprefix=really+use%2Coffice-products%2C165&sr=1-4 )
