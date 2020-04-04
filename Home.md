@@ -17,7 +17,7 @@ Shortage of filtering facepiece respirators (FFR) might be alleviated somewhat i
 
 ## Design History
 
-* 04-04-20 - [prototype v4.0](Prototype-Design-v4.0): first published prototype - NOT READY FOR USE
+* [prototype v4.0](Prototype-Design-v4.0) - 04-Apr-20: first published prototype - NOT READY FOR USE
 
 ## Team
 * Will Stott (will@c19Quarantine.org): PhD (Large Clinical trial for Ovarian Cancer, UCL Institute for Womens Health) currently working as a Software Developer
