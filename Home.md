@@ -4,7 +4,7 @@ Project registered with HelpWithCovid - [UV-C Light cabinet to sterilise used FF
 
 ***
 ## Objective
-Shortage of filtering facepiece respirators (FFR) might be alleviated somewhat if they could be reused by sterilising them in a simple device - i.e. something a DIY person could build and supply to hospitals, GP surgeries, etc. There is evidence that a UV-C light cabinet might serve this purpose - see references. This project would seek to develop such a cabinet, test its effectiveness for SARS-Cov-2 virus and then produce instructions for its construction by a DIY person together with sources for parts. 
+Shortage of filtering facepiece respirators (FFR) might be alleviated somewhat if they could be reused by sterilising them in a simple device - i.e. something a DIY person could build and supply to hospitals, GP surgeries, etc. There is evidence that a UV-C light cabinet might serve this purpose. This project would seek to develop such a cabinet, test its effectiveness for SARS-Cov-2 virus and then produce instructions for its construction by a DIY person together with sources for parts. 
 
 ## References
 * [Evaluation of Five Decontamination Methods for Filtering Facepiece Respirators](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2781738/) - Paper authored by scientists at US Center for Disease Control and Prevention (CDC)
