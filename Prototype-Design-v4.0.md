@@ -5,7 +5,7 @@
 
 * [Sketch](https://github.com/wpqs/C19UVCSteriliserForFFR/blob/master/CabinetDesign/DIY-UVC-LightCabinetToSteriliseUsedFFRMask-Sketch-V4.0.pdf) 
 * [Cross section](https://github.com/wpqs/C19UVCSteriliserForFFR/blob/master/CabinetDesign/DIY-UVC-LightCabinetToSteriliseUsedFFRMask-CrossSection-V4.0.pdf)
-* [Simon's update](https://github.com/wpqs/C19UVCSteriliserForFFR/blob/master/CabinetDesign/DIY-UVC-LightCabinetToSteriliseUsedFFRMask-Sketch-V4.1.pdf)
+* [Simon's update v4.1](https://github.com/wpqs/C19UVCSteriliserForFFR/blob/master/CabinetDesign/DIY-UVC-LightCabinetToSteriliseUsedFFRMask-Sketch-V4.1.pdf)
 
 ### Notes
 
@@ -21,4 +21,10 @@
 
 ### Comments from Reviewers
 
-* none received as yet
+ * Simon: Add cross pieces to the bulb support to stop it falling into the box and use thicker foil (take away container) to provide better protection for the wooden support as well as being easier to fold into a shade for the bulb - see [version 4.1 lower](https://github.com/wpqs/C19UVCSteriliserForFFR/blob/master/CabinetDesign/DIY-UVC-LightCabinetToSteriliseUsedFFRMask-Sketch-V4.1.pdf)
+ * Simon: Create a larger box for use by a number of doctors, nurses, etc. - see [version 4.1 upper](https://github.com/wpqs/C19UVCSteriliserForFFR/blob/master/CabinetDesign/DIY-UVC-LightCabinetToSteriliseUsedFFRMask-Sketch-V4.1.pdf) 
+ * Simon: Place the bulb in the bottom of the box rather than suspending from the top - see [version 4.1 upper](https://github.com/wpqs/C19UVCSteriliserForFFR/blob/master/CabinetDesign/DIY-UVC-LightCabinetToSteriliseUsedFFRMask-Sketch-V4.1.pdf) This reduces the need to build the bulb support and avoids the problem of the bulb cooking the support as hot air rises. It also means the bulb holder can be permanently fixed to the box rather than being a moveable part that potentially is handled by the user. The downside is that cleaning the box may be more difficult.
+* Will: What are the requirements for cleaning the box? Does it need cleaning after each use, or once a week? Does it need to be cleaned with bleach solution, or just wiped with a cloth that has been put into bleach? How do you clean the bulb, cable etc?
+* Simon: Why not use a [cake cooling rack](https://www.amazon.co.uk/Cake-Boss-Stainless-Baking-Cooling/dp/B00I1DFJY0) bolted to the side of the box instead of the nylon cord? It avoids the need to thread the cord or the mask falling onto the lamp. 
+* Simon: Are the UV-C lamps harmful to people, especially eyes (causing cateracts, etc)? Does the box need to be light tight? Could this be acheived by lining the box with aluminium (kitchen) foil or painting it with black paint? How do you let the heat dissipate? What sort of heat build-up is expected? 
+* Preyas: Where will it be used? If used in a hospital will a home-built device be acceptable? If accepted, will it be subject to testing by say a hospital electrician? Alternatively, if used at home will be acceptable for care workers to bring their masks home?
