@@ -5,6 +5,7 @@
 
 * [Sketch](https://github.com/wpqs/C19UVCSteriliserForFFR/blob/master/CabinetDesign/DIY-UVC-LightCabinetToSteriliseUsedFFRMask-Sketch-V4.0.pdf) 
 * [Cross section](https://github.com/wpqs/C19UVCSteriliserForFFR/blob/master/CabinetDesign/DIY-UVC-LightCabinetToSteriliseUsedFFRMask-CrossSection-V4.0.pdf)
+* [Simon's update](https://github.com/wpqs/C19UVCSteriliserForFFR/blob/master/CabinetDesign/DIY-UVC-LightCabinetToSteriliseUsedFFRMask-Sketch-V4.1.pdf)
 
 ### Notes
 
