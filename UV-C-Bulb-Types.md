@@ -6,4 +6,4 @@ with [Ballast L7/9/11.307](https://www.svetila.com/en/ballasts-magnetic/9673-bal
 
 ## LED
 
-[LEDWV.com] (https://www.ledwv.com/uv/uvc-led-deep-uv-lamp-sterilizer-for-water-p-1295.html?zenid=c87hrevo5ibj7t2pp9hs6nauu0)
+* [LEDWV.com](https://www.ledwv.com/uv/uvc-led-deep-uv-lamp-sterilizer-for-water-p-1295.html?zenid=c87hrevo5ibj7t2pp9hs6nauu0)
