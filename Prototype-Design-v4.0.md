@@ -6,7 +6,7 @@
 * [Sketch](https://github.com/wpqs/C19UVCSteriliserForFFR/blob/master/CabinetDesign/DIY-UVC-LightCabinetToSteriliseUsedFFRMask-Sketch-V4.0.pdf) 
 * [Cross section](https://github.com/wpqs/C19UVCSteriliserForFFR/blob/master/CabinetDesign/DIY-UVC-LightCabinetToSteriliseUsedFFRMask-CrossSection-V4.0.pdf)
 * [Simon's update v4.1](https://github.com/wpqs/C19UVCSteriliserForFFR/blob/master/CabinetDesign/DIY-UVC-LightCabinetToSteriliseUsedFFRMask-Sketch-V4.1.pdf)
-* [Simplest Possible Desing v4.2](https://github.com/wpqs/C19UVCSteriliserForFFR/blob/master/CabinetDesign/DIY-UVC-DeskLampToDecontaminateUsedFFRMask-Sketch-V4.2.pdf)
+* [Simplest Possible Design v4.2](https://github.com/wpqs/C19UVCSteriliserForFFR/blob/master/CabinetDesign/DIY-UVC-DeskLampToDecontaminateUsedFFRMask-Sketch-V4.2.pdf)
 
 ### Notes
 
@@ -29,4 +29,4 @@
 * Simon: Why not use a [cake cooling rack](https://www.amazon.co.uk/Cake-Boss-Stainless-Baking-Cooling/dp/B00I1DFJY0) bolted to the side of the box instead of the nylon cord? It avoids the need to thread the cord or the mask falling onto the lamp. 
 * Simon: Are the UV-C lamps harmful to people, especially eyes (causing cateracts, etc)? Does the box need to be light tight? Could this be acheived by lining the box with aluminium (kitchen) foil or painting it with black paint? How do you let the heat dissipate? What sort of heat build-up is expected? 
 * Preyas: Where will it be used? If used in a hospital will a home-built device be acceptable? If accepted, will it be subject to testing by say a hospital electrician? Alternatively, if used at home will be acceptable for care workers to bring their masks home?
-* Will: As an exercise let's ask the question: Can we make a simpler design than [v4.2](https://github.com/wpqs/C19UVCSteriliserForFFR/blob/master/CabinetDesign/DIY-UVC-DeskLampToDecontaminateUsedFFRMask-Sketch-V4.2.pdf)? What are the advantages of v4.0 (or v4.1) over a desklamp fitted with a UV-C bulb which decontaminates a mask placed on a desk? Note: Even this simplest design still needs validation for it to be used safely. 
+* Will: Arising from a conversation with Preyas yesterday as an exercise I asked myself the question: Can we make a simpler design than [v4.2](https://github.com/wpqs/C19UVCSteriliserForFFR/blob/master/CabinetDesign/DIY-UVC-DeskLampToDecontaminateUsedFFRMask-Sketch-V4.2.pdf)? What are the advantages of v4.0 (or v4.1) over just a desklamp fitted with a UV-C bulb which decontaminates a mask placed on a desk? Note: Even this simplest design still needs validation for it to be used safely. The desklamp would also need to be checked by an electrician before it could be used in a hospital or GP surgery. Other obvious drawbacks that come to mind are a) the mask isn't contained so could contaminate the desk, office, etc b) you would need to provide some sort of desk c) limited to processing one or two masks at a time d) someone might accidentally change 'd' by moving the lamp arm.   
