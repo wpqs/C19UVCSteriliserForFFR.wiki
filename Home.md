@@ -24,4 +24,7 @@ The current shortage of filtering facepiece respirators (FFR) might be alleviate
 * Leopold Matthews (kai@c19quarantine.org): Medical Doctor, GP Senior House Officer
 * Simon Battensby (simon@c19quarantine.org): Inventor, props designer
 
+## Related GitHub Projects
+List of GitHub projects with the same aim run by other teams 
+
 
