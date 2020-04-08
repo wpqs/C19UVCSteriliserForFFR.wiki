@@ -4,7 +4,7 @@ Project registered with HelpWithCovid - [UV-C Light cabinet to decontaminate use
 
 ***
 ## Objective
-The current shortage of filtering facepiece respirators (FFR) might be alleviated if they could be reused by decontaminating them in a simple device - i.e. something a DIY person could build and supply to hospitals, GP surgeries, etc. There is evidence that a UV-C light cabinet might serve this purpose. This project seeks to encourage the production of such cabinets having the following key characteristics:
+The current shortage of filtering facepiece respirators (FFR) might be alleviated if they could be reused by decontaminating them in a simple device - i.e. something a DIY person could build and supply to hospitals, GP surgeries, etc. There is evidence that a UV-C light cabinet might serve this purpose. This project seeks to encourage the production of such cabinets with the following key characteristics:
 * constructed from a design which has been tested for its effectiveness in decontaminating FFR masks against the SARS-Cov-2 virus as well as for its operator safety. Above all else the cabinet must be safe.
 * built at home using cheap, readily available components. DIY construction avoids the need for setting-up manufacturing facilities, distribution, etc.
 * checked for use at each location according to applicable regulations. The use of a DIY appliance at a hospital or GP surgery needs careful consideration, but at a minimum an electrician will need to check the cabinet is constructed according to the design and is safe to use.
