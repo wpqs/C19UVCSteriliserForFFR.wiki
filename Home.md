@@ -8,7 +8,7 @@ The current shortage of filtering facepiece respirators (FFR) might be alleviate
 * constructed from a design which has been [tested](Testing-Protocols) for its effectiveness in decontaminating FFR masks against the SARS-Cov-2 virus as well as for its operator safety. Above all else the cabinet must be safe.
 * built at home using cheap, readily available components. DIY construction avoids the need for setting-up manufacturing facilities, distribution, etc.
 * checked for use at each location according to applicable regulations. The use of a DIY appliance at a hospital or GP surgery needs careful consideration, but at a minimum an electrician will need to check the cabinet is constructed according to the design and is safe to use.
-* used according to Standard Operating Procedures (SOP) for the design. A key part of the design is the production of clear instructions for the safe use of the cabinet which can be adapted for local requirements.
+* used according to [Standard Operating Procedures (SOP)](Standard-Operating-Procedure) for the design. A key part of the design is the production of clear instructions for the safe use of the cabinet which can be adapted for local requirements.
 
 We envisage that multiple groups will undertake the development of a design and its subsequent testing. This Head Project aims to support such groups by sharing information and providing common standards. To this end we will develop our own design in order to explore the problems others will face. We will also act as a central resource for DIY people seeking to select a verified design from which to build their own cabinets.
 
