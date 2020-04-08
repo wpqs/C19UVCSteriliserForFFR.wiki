@@ -5,3 +5,5 @@ Testing is essential to prove that the design is safe and effective. It is impor
 ### Working with a Lab to establish your testing protocol
 
 ### Sample Testing Protocol
+
+### Publishing the Test Results
