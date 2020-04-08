@@ -2,6 +2,11 @@ Please send your comments about the prototype designs to will@c19act.org. The fo
 
 ## V4.0
 
+### Drawings and sketches
+* [Simon's update v4.1](https://github.com/wpqs/C19UVCSteriliserForFFR/blob/master/CabinetDesign/DIY-UVC-LightCabinetToSteriliseUsedFFRMask-Sketch-V4.1.pdf)
+* [Simplest Possible Design v4.2](https://github.com/wpqs/C19UVCSteriliserForFFR/blob/master/CabinetDesign/DIY-UVC-DeskLampToDecontaminateUsedFFRMask-Sketch-V4.2.pdf)
+
+### Comment
 * Simon: Add cross pieces to the bulb support to stop it falling into the box and use thicker foil (take away container) to provide better protection for the wooden support as well as being easier to fold into a shade for the bulb - see version 4.1 lower 
 * Simon: Create a larger box for use by a number of doctors, nurses, etc. - see version 4.1 upper 
 Simon: Place the bulb in the bottom of the box rather than suspending from the top - see version 4.1 upper This reduces the need to build the bulb support and avoids the problem of the bulb cooking the support (hot air rises). It also means the bulb holder can be permanently fixed to the box rather than being a moveable part that potentially is handled by the user. The downside is that cleaning the box may be more difficult.
