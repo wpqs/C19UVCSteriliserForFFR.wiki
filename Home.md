@@ -19,7 +19,7 @@ The current shortage of filtering facepiece respirators (FFR) might be alleviate
 
 * [prototype v4.0](Prototype-Design-v4.0) - 04-Apr-20: first published prototype - NOT READY FOR USE
 
-## Team
+## Head Team
 * Will Stott (will@c19act.org): PhD (Large Clinical trial for Ovarian Cancer, UCL Institute for Womens Health) currently working as a Software Developer
 * Leopold Matthews (kai@c19quarantine.org): Medical Doctor, GP Senior House Officer
 * Simon Battensby (simon@c19quarantine.org): Inventor, props designer
