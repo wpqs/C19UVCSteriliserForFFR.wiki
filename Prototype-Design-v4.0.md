@@ -8,7 +8,7 @@
 * [Simon's update v4.1](https://github.com/wpqs/C19UVCSteriliserForFFR/blob/master/CabinetDesign/DIY-UVC-LightCabinetToSteriliseUsedFFRMask-Sketch-V4.1.pdf)
 * [Simplest Possible Design v4.2](https://github.com/wpqs/C19UVCSteriliserForFFR/blob/master/CabinetDesign/DIY-UVC-DeskLampToDecontaminateUsedFFRMask-Sketch-V4.2.pdf)
 
- Comments about this version of the design are provided by [Peer-Review](Peer-Review-of-Prototype-Designs)
+ Comments about this version of the design are provided by [Peer-Review 4.0](Peer-Review-of-Prototype-Designs#v4.0)
 
 ### Notes
 
