@@ -4,7 +4,12 @@ Project registered with HelpWithCovid - [UV-C Light cabinet to decontaminate use
 
 ***
 ## Objective
-The current shortage of filtering facepiece respirators (FFR) might be alleviated if they could be reused by decontaminating them in a simple device - i.e. something a DIY person could build and supply to hospitals, GP surgeries, etc. There is evidence that a UV-C light cabinet might serve this purpose. This project seeks to develop such a cabinet using components from a variety of common sources, test its effectiveness for decontamination against the SARS-Cov-2 virus, and then produce instructions for its construction and use. In this way people subsequently using the cabinet can have higher confidence in its effectiveness than they would by just exposing their masks to some form of UV-C light for a period that has not been properly assessed. 
+The current shortage of filtering facepiece respirators (FFR) might be alleviated if they could be reused by decontaminating them in a simple device - i.e. something a DIY person could build and supply to hospitals, GP surgeries, etc. There is evidence that a UV-C light cabinet might serve this purpose. This project seeks to encourage the development of such cabinets having the following key characteristics:
+* built at home using cheap, readily available components. DIY construction avoids the need for setting-up manufacturing facilities, distribution, etc.
+* constructed from a design which has been tested for its effectiveness in decontaminating FFR masks against the SARS-Cov-2 virus as well as for its operator safety. Above all else the cabinet must be safe.
+* used according to Standard Operating Procedures for the design. There must be clear instructions for the safe use of the cabinet.
+* checked for use at each location according to applicable regulations. The use of a DIY appliance at a hospital or GP surgery needs careful consideration. At a minimum an electrician needs to check that the cabinet is constructed according to the design and is safe to use.
+We envisage that multiple groups will undertake the development of a design and its subsequent testing. This Head Project aims to support such groups by sharing information and acting as a central resource for people seeking a verified design from which to build their own cabinet. We will also develop our own design in order to explore the problems others will face.
 
 ## References
 * [Evaluation of Five Decontamination Methods for Filtering Facepiece Respirators](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2781738/) - Paper authored by scientists at US Center for Disease Control and Prevention (CDC)
@@ -19,7 +24,7 @@ The current shortage of filtering facepiece respirators (FFR) might be alleviate
 
 * [prototype v4.0](Prototype-Design-v4.0) - 04-Apr-20: first published prototype - NOT READY FOR USE
 
-## Head Team
+## Team
 * Will Stott (will@c19act.org): PhD (Large Clinical trial for Ovarian Cancer, UCL Institute for Womens Health) currently working as a Software Developer
 * Leopold Matthews (kai@c19quarantine.org): Medical Doctor, GP Senior House Officer
 * Simon Battensby (simon@c19quarantine.org): Inventor, props designer
