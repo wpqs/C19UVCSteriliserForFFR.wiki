@@ -10,7 +10,7 @@ The current shortage of filtering facepiece respirators (FFR) might be alleviate
 * checked for use at each location according to applicable regulations. The use of a DIY appliance at a hospital or GP surgery needs careful consideration, but at a minimum an electrician will need to check the cabinet is constructed according to the design and is safe to use.
 * used according to Standard Operating Procedures (SOP) for the design. A key part of the design is the production of clear instructions for the safe use of the cabinet which can be adapted for local requirements.
 
-We envisage that multiple groups will undertake the development of a design and its subsequent testing. This Head Project aims to support such groups by sharing information and providing common standards. We will also develop our own design in order to explore the problems others will face and act as a central resource for DIY people seeking to select a verified design from which to build their own cabinets.
+We envisage that multiple groups will undertake the development of a design and its subsequent testing. This Head Project aims to support such groups by sharing information and providing common standards. To this end we will develop our own design in order to explore the problems others will face. We will also act as a central resource for DIY people seeking to select a verified design from which to build their own cabinets.
 
 ## References
 * [Evaluation of Five Decontamination Methods for Filtering Facepiece Respirators](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2781738/) - Paper authored by scientists at US Center for Disease Control and Prevention (CDC)
