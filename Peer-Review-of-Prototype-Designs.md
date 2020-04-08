@@ -2,7 +2,7 @@ Please send your comments about the prototype designs to will@c19act.org. The fo
 
 ## V4.0
 
-### Drawings and sketches
+### Further drawings and sketches
 * [Simon's update v4.1](https://github.com/wpqs/C19UVCSteriliserForFFR/blob/master/CabinetDesign/DIY-UVC-LightCabinetToSteriliseUsedFFRMask-Sketch-V4.1.pdf)
 * [Simplest Possible Design v4.2](https://github.com/wpqs/C19UVCSteriliserForFFR/blob/master/CabinetDesign/DIY-UVC-DeskLampToDecontaminateUsedFFRMask-Sketch-V4.2.pdf)
 
