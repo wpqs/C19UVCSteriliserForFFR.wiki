@@ -31,6 +31,8 @@ We envisage that multiple groups will undertake the development of a design and 
 * Simon Battensby (simon@c19quarantine.org): Inventor, props designer
 
 ## Related GitHub Projects
-List of GitHub projects with the same aim run by other teams 
+List of GitHub projects with the same aim run by other teams
+* [Chennai, India](https://github.com/gnsh9621/UV-C-Light-cabinet-to-decontaminate-used-FFR-masks-)
+ 
 
 
